@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
+  "versionCode": 5,
+  "versionName": "1.0.5",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "연잎 건너기: 개구리, 가라앉는 연잎"
+  "notes": "색칠 놀이 추가 (도안 9장, 내 그림 불러오기)"
 }
