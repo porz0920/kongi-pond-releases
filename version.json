@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.3",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "첫 버전: 젤리 대결, 물길 12판"
+  "notes": "연잎 건너기, 로봇 상대 추가"
 }
