@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
+  "versionCode": 4,
+  "versionName": "1.0.4",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "연잎 건너기, 로봇 상대 추가"
+  "notes": "연잎 건너기: 개구리, 가라앉는 연잎"
 }
