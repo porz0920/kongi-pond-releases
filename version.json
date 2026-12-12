@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
+  "versionCode": 9,
+  "versionName": "1.0.9",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "색칠 놀이: 작은 칸도 칠해지게"
+  "notes": "색칠 놀이: 넣은 그림 휴지통 버튼"
 }
