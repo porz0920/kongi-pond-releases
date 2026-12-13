@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.10",
+  "versionCode": 11,
+  "versionName": "1.0.11",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "그림 불러오기: JPG 사진도 확실히"
+  "notes": "색칠 폴더: 동물 친구들, 공주님 레벨 1~5 (50장)"
 }
