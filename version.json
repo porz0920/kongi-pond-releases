@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.17",
+  "versionCode": 18,
+  "versionName": "1.0.18",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "색칠 놀이: 내 그림 사용자 폴더 생성 및 드래그 분류 기능 추가"
+  "notes": "외부 도안 업로드 시 선 추출 및 굵히기 제거"
 }
