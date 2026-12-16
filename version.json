@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
+  "versionCode": 20,
+  "versionName": "1.0.20",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "feat: 여러 장 동시 그림 추가(다중 선택) 및 색칠 화면 최대 확대 8배 상향"
+  "notes": "feat: 색칠 팔레트 80색(5상자)으로 확장"
 }
