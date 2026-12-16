@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.16",
+  "versionCode": 17,
+  "versionName": "1.0.17",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "CI: 스텝 if 식에서 secrets 직접 참조 오류 수정"
+  "notes": "색칠 놀이: 내 그림 사용자 폴더 생성 및 드래그 분류 기능 추가"
 }
