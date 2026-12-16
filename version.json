@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.12",
+  "versionCode": 16,
+  "versionName": "1.0.16",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "색칠 놀이 그림 50장 새로: 그림마다 포즈·표정·소품·장소가 달라요"
+  "notes": "CI: 스텝 if 식에서 secrets 직접 참조 오류 수정"
 }
