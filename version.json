@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.21",
+  "versionCode": 22,
+  "versionName": "1.0.22",
   "apk": "https://raw.githubusercontent.com/porz0920/kongi-pond-releases/main/kongi-pond.apk",
-  "notes": "feat: 무지개·반짝이·하트 등 마법 색 16종 상자 추가"
+  "notes": "화가 혜나 테마로 앱 아이콘·스플래시·홈 마스코트 디자인 개편"
 }
